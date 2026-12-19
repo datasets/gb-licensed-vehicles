@@ -2,8 +2,7 @@
 (year-ends from 1994), from the Department for Transport's vehicle licensing statistics, table VEH1103b.
 
 The table's address changes with each release, so the build finds it on the GOV.UK content API page for the
-vehicle licensing data tables (attachment title "Licensed vehicles at the end of the quarter by body type and fuel
-type"), reads the ODS with the standard library and converts thousands to whole vehicles.
+vehicle licensing data tables (the .ods attachment whose address contains "veh1103"), reads the ODS with the standard library and converts thousands to whole vehicles.
 Writes data/licensed-vehicles.csv. Run: python3 scripts/build.py
 """
 import csv
@@ -53,7 +52,7 @@ def ods_sheet(raw, name):
 def main():
     page = json.loads(get(PAGE))
     url = next(a["url"] for a in page["details"]["attachments"]
-               if a.get("title", "").startswith("Licensed vehicles at the end of the quarter by body type and fuel type") and a["url"].endswith(".ods"))
+               if "veh1103" in a["url"].lower() and a["url"].endswith(".ods"))
     rows = ods_sheet(get(url), "VEH1103b_All")
     hi = next(i for i, r in enumerate(rows) if r and r[0] == "Geography")
     head = rows[hi]

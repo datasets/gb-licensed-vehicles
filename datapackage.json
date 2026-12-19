@@ -38,7 +38,7 @@
           {
             "name": "quarter",
             "type": "string",
-            "description": "Quarter, as YYYY-Qn (year-end only to 2008)."
+            "description": "Quarter, as YYYY-Qn (year-end only to 2008, plus 2008-Q3)."
           },
           {
             "name": "quarter_end",
@@ -167,6 +167,10 @@
               "Fuel",
               "m"
             ]
+          },
+          {
+            "calculate": "indexof(['Petrol','Diesel','Hybrid','Battery electric','Other'], datum.Fuel)",
+            "as": "fuel_order"
           }
         ],
         "mark": {
@@ -218,10 +222,6 @@
               ]
             }
           },
-          "order": {
-            "field": "Fuel",
-            "sort": "ascending"
-          },
           "tooltip": [
             {
               "field": "quarter",
@@ -236,7 +236,12 @@
               "format": ".2f",
               "title": "Million cars"
             }
-          ]
+          ],
+          "order": {
+            "field": "fuel_order",
+            "type": "quantitative",
+            "sort": "ascending"
+          }
         }
       }
     }

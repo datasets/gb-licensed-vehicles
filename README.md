@@ -2,15 +2,15 @@ Nearly 2 million battery-electric cars were licensed in Great Britain by the mid
 
 ## What stands out
 
-- **Diesel's rise and fall**: from 7% of cars in 1994 to a peak of 40% in 2018 (12.4 million cars), then down to 27% as sales collapsed after the 2015 emissions scandal and tax changes.
-- **Hybrids have overtaken battery-electric cars**: 4.2 million hybrid cars, plug-in or not, against 2.0 million battery-electric ones in mid-2026.
+- **Diesel's rise and fall**: from 7% of cars in 1994 to a peak of 40% in 2018 (12.4 million cars), then down to 27% as new diesel sales fell after the 2015 emissions scandal and the 2017 vehicle tax changes.
+- **Hybrids still outnumber battery-electric cars two to one**: 4.2 million hybrid cars, plug-in or not, against 2.0 million battery-electric ones in mid-2026.
 - **The fleet keeps growing**: 41.5 million licensed vehicles of all kinds in Great Britain, up from 25.2 million at the end of 1994.
 
 ## Data
 
 - `data/licensed-vehicles.csv`: one row per quarter, area and body type: the number of licensed vehicles by fuel type (petrol, diesel, hybrid and plug-in hybrid petrol and diesel, battery electric, range-extended electric, fuel cell, gas and other) and in total. Areas are England, Scotland, Wales and Great Britain from 1994, and Northern Ireland and the United Kingdom from 2014. Body types are cars, motorcycles, light and heavy goods vehicles, buses and coaches, other vehicles and the total.
 
-Counts are taken at the end of each year to 2008 and the end of each quarter since. A licensed vehicle is one with a current vehicle tax licence or registered as exempt; vehicles declared off the road (SORN) are not included. The source gives thousands to three decimal places, so the figures here are whole vehicles.
+Counts are taken at the end of each year to 2008 (with one extra count for September 2008) and the end of each quarter since. A licensed vehicle is one with a current vehicle tax licence or registered as exempt, per DfT's [notes and definitions](https://www.gov.uk/government/publications/vehicle-licensing-statistics-notes-and-definitions); vehicles declared off the road (SORN) are not included. Great Britain can be slightly more than England, Scotland and Wales added up, because some vehicles have no postcode that places them in a nation. The source gives thousands to three decimal places, so the figures here are whole vehicles; a count DfT marks as low but not zero would be blank (there are none at present).
 
 ## Source and licence
 
