@@ -2,7 +2,7 @@ Nearly 2 million battery-electric cars were licensed in Great Britain by the mid
 
 ## What stands out
 
-- **Diesel's rise and fall**: from 7% of cars in 1994 to a peak of 40% in 2018 (12.4 million cars), then down to 27% as new diesel sales fell after the 2015 emissions scandal and the 2017 vehicle tax changes.
+- **Diesel's rise and fall**: from 7% of cars in 1994 to a peak of 40% in 2018 (12.4 million cars), then down to 27%. New diesel sales in the UK [hit a record in 2016](https://www.just-auto.com/?p=68941), the year after the emissions scandal, then [fell 17% in 2017](https://www.just-auto.com/?p=70603), when vehicle tax also changed.
 - **Hybrids still outnumber battery-electric cars two to one**: 4.2 million hybrid cars, plug-in or not, against 2.0 million battery-electric ones in mid-2026.
 - **The fleet keeps growing**: 41.5 million licensed vehicles of all kinds in Great Britain, up from 25.2 million at the end of 1994.
 
